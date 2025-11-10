@@ -21,9 +21,9 @@
 ```typescript
 const UdayKumar = {
     role: "Full Stack Developer & AI/ML Enthusiast",
-    location: "Airoli, Maharashtra, IN 🇮🇳",
+    location: "Kakinada, Andhra Pradesh, IND 🇮🇳",
     education: "B.Tech Student",
-    currentWork: "IoT Research Intern @ IIIT-Hyderabad",
+    currentWork: "Live Projects Building",
     research: ["LSTM Time Series", "RNN", "CNN", "Deep Learning"],
     passion: "Building Scalable Solutions & AI Innovation",
     internships: 11,
